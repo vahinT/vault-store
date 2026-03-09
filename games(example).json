@@ -1,0 +1,83 @@
+{
+  "storeVersion": "1.0.0",
+  "games": [
+    {
+      "id": "snake",
+      "name": "Snake Classic",
+      "genre": "Arcade",
+      "description": "A faithful Python/pygame recreation of the classic Snake game. Navigate the snake, eat apples and avoid the walls. Features smooth controls, growing difficulty and a game-over screen.",
+      "version": "1.0.0",
+      "size": "2 MB",
+      "author": "VaultStore",
+      "tags": ["Arcade", "Retro", "Single-player"],
+      "requirements": "Python 3.8+, pygame (auto-installed)",
+      "cover": "",
+      "installer": "games/snake/install.py"
+    },
+    {
+      "id": "pong",
+      "name": "Pong Remastered",
+      "genre": "Arcade",
+      "description": "Two-player Pong with smooth physics, score tracking and a dark neon aesthetic. Great for local multiplayer.",
+      "version": "1.2.0",
+      "size": "3 MB",
+      "author": "VaultStore",
+      "tags": ["Arcade", "Multiplayer", "Retro"],
+      "requirements": "Python 3.8+, pygame (auto-installed)",
+      "cover": "",
+      "installer": "games/pong/install.py"
+    },
+    {
+      "id": "tetris",
+      "name": "Tetris Vault Edition",
+      "genre": "Puzzle",
+      "description": "Full Tetris implementation with level progression, high score tracking and slick modern visuals. Press SPACE for hard drop!",
+      "version": "2.0.1",
+      "size": "4 MB",
+      "author": "VaultStore",
+      "tags": ["Puzzle", "Single-player", "Casual"],
+      "requirements": "Python 3.8+, pygame (auto-installed)",
+      "cover": "",
+      "installer": "games/tetris/install.py"
+    },
+    {
+      "id": "asteroids",
+      "name": "Asteroids HD",
+      "genre": "Shooter",
+      "description": "Blast asteroids in this high-definition remake. Features particle explosions, ship physics, and endless escalating waves.",
+      "version": "1.5.0",
+      "size": "5 MB",
+      "author": "VaultStore",
+      "tags": ["Shooter", "Arcade", "Action"],
+      "requirements": "Python 3.8+, pygame (auto-installed)",
+      "cover": "",
+      "installer": "games/asteroids/install.py"
+    },
+    {
+      "id": "minesweeper",
+      "name": "Minesweeper Pro",
+      "genre": "Puzzle",
+      "description": "Classic Minesweeper with Easy / Medium / Hard difficulty levels, a timer, best-time records and a clean dark interface.",
+      "version": "1.0.2",
+      "size": "1 MB",
+      "author": "VaultStore",
+      "tags": ["Puzzle", "Casual"],
+      "requirements": "Python 3.8+, tkinter (built-in)",
+      "cover": "",
+      "installer": "games/minesweeper/install.py"
+    },
+    {
+      "id": "space_invaders",
+      "name": "Space Invaders",
+      "genre": "Shooter",
+      "description": "Pixel-perfect Space Invaders remake with alien waves, destructible shields, mystery ship and boss fights.",
+      "version": "1.1.0",
+      "size": "4 MB",
+      "author": "VaultStore",
+      "tags": ["Shooter", "Arcade", "Retro"],
+      "requirements": "Python 3.8+, pygame (auto-installed)",
+      "cover": "",
+      "installer": "games/space_invaders/install.py"
+    }
+  ]
+}
